@@ -1,0 +1,5 @@
+build/
+sdkconfig
+sdkconfig.old
+main/wifi_local.h
+managed_components/

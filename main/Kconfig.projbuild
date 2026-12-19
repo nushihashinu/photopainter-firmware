@@ -1,0 +1,9 @@
+menu "PhotoPainter"
+config PHOTO_MINUTES
+    int "Minutes after success (0 = midnight JST)"
+    range 0 60
+    default 3
+config PHOTO_REVERSE
+    bool "Rotate portrait by another 180 degrees"
+    default n
+endmenu
